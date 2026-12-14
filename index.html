@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio ธนภัทร สายลม</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Prompt','sans-serif']},colors:{ink:'#0a0b1e',panel:'#14163a',volt:'#7c3aed',sakura:'#ff4d8d',aqua:'#22d3ee'}}}}
+</script>
+<style>
+body{background:#0a0b1e;color:#dbe2ff;font-family:Prompt,sans-serif}
+.dots{background-image:radial-gradient(rgba(34,211,238,.13) 1px,transparent 1px);background-size:22px 22px}
+.speed{background:repeating-conic-gradient(from 0deg at 70% 45%,rgba(124,58,237,.16) 0 2deg,transparent 2deg 9deg)}
+.cut{clip-path:polygon(0 0,100% 0,100% 88%,94% 100%,0 100%)}
+.cut-r{clip-path:polygon(7% 0,100% 0,100% 100%,0 100%,0 12%)}
+.panel{background:#14163a;border:1px solid rgba(34,211,238,.25);transition:.25s}
+.panel:hover{border-color:#ff4d8d;box-shadow:0 0 28px rgba(255,77,141,.28)}
+.btn{display:inline-block;padding:.75rem 1.6rem;font-weight:700;color:#fff;background:linear-gradient(90deg,#ff4d8d,#7c3aed);clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%);transition:.2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn2{display:inline-block;padding:.7rem 1.5rem;font-weight:700;color:#22d3ee;border:2px solid #22d3ee;transition:.2s}
+.btn2:hover{background:#22d3ee;color:#0a0b1e}
+.h2{font-size:1.9rem;font-weight:800;color:#fff;border-left:6px solid #ff4d8d;padding-left:.8rem;margin-bottom:1.5rem}
+.nav a.on{color:#0a0b1e;background:#22d3ee}
+.nav a:not(.on):hover{color:#ff4d8d}
+.fade{animation:in .8s ease both}@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-aqua/20">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="../files/index.html" class="text-xl font-extrabold text-white">TANAPAT<span class="text-sakura">.</span>PF</a>
+<button id="menuBtn" class="md:hidden text-aqua text-2xl" aria-label="เปิดเมนู">&#9776;</button>
+<nav id="menu" class="nav hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent flex-col md:flex-row gap-1 p-4 md:p-0 text-sm font-medium">
+<a href="../files/index.html" class="px-4 py-2 on" aria-current="page">หน้าแรก</a>
+<a href="../files/about.html" class="px-4 py-2 ">เกี่ยวกับฉัน</a>
+<a href="../files/projects.html" class="px-4 py-2 ">ผลงาน</a>
+<a href="../files/activities.html" class="px-4 py-2 ">กิจกรรม</a>
+<a href="../files/contact.html" class="px-4 py-2 ">ติดต่อ</a>
+</nav>
+</div>
+</header>
+<main class="flex-1">
+<section class="dots speed relative overflow-hidden"><div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+<div class="fade">
+<p class="inline-block bg-sakura text-white text-sm font-bold px-3 py-1 -skew-x-12 mb-5">Portfolio TCAS 2026</p>
+<h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">รักษิตา สอนจันทร์&nbsp;</h1>
+<p class="text-aqua text-xl mt-2">"แกรนด์" · นักเรียนชั้น ม.5</p>
+<p class="mt-5 text-slate-300 leading-relaxed max-w-md">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา แผนการเรียนวิทย์-คณิต<br>เป้าหมาย: <b class="text-white">คณะสัตวแพทย์ศาสตร์ ภาควิชาสัตวแพทย์สาธารณสุข</b><br>
+  </p>
+<div class="mt-8 flex flex-wrap gap-4"><a href="../files/projects.html" class="btn">ดูผลงานของฉัน</a><a href="../files/contact.html" class="btn2">ติดต่อฉัน</a></div></div>
+<div class="relative max-w-sm mx-auto w-full"><div class="absolute inset-0 translate-x-4 translate-y-4 bg-gradient-to-br from-sakura to-volt cut-r"></div>
+<div class="relative cut-r border-2 border-aqua"><!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+<img src="images/S__38420487.jpg" alt="รูปโปรไฟล์นักเรียน" class="w-full aspect-square object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/14163a/22d3ee?text=Image'"></div></div>
+</div></section>
+<section class="max-w-6xl mx-auto px-4 mt-16"><h2 class="h2">ผลงานเด่น</h2>
+<div class="grid md:grid-cols-3 gap-6"><a href="../files/projects.html" class="panel block group overflow-hidden"><div class="overflow-hidden"><!-- เปลี่ยนเป็นภาพปกผลงานที่ 1 (แอปพลิเคชัน): images/project1.jpg -->
+<img src="images/S__38690826_0.jpg" alt="แอปจัดการเวลาเรียน StudyQuest" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'"></div>
+<div class="p-5"><p class="text-aqua text-sm">กิจกรรมค่ายสัตวแพทย์&nbsp;</p>
+  <h3 class="text-lg font-bold text-white mt-1">การผ่าหัวใจหมู&nbsp;</h3>
+</div></a><a href="../files/projects.html" class="panel block group overflow-hidden"><div class="overflow-hidden"><!-- เปลี่ยนเป็นภาพปกผลงานที่ 2 (วิทยาศาสตร์): images/project2.jpg -->
+<img src="images/S__38690831_0.jpg" alt="เครื่องกรองน้ำจากกากกาแฟ" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'"></div>
+<div class="p-5"><p class="text-aqua text-sm">กิจกรรมค่ายสัตวแพทย์</p>
+  <h3 class="text-lg font-bold text-white mt-1">การผ่ากบ&nbsp;</h3>
+</div></a><a href="../files/projects.html" class="panel block group overflow-hidden"><div class="overflow-hidden"><!-- เปลี่ยนเป็นภาพปกผลงานที่ 3 (ศิลปะ/ออกแบบ): images/project3.jpg -->
+<img src="images/S__38690828_0.jpg" alt="โปสเตอร์รณรงค์ลดขยะพลาสติก" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'"></div>
+<div class="p-5"><p class="text-aqua text-sm">กิจกรรมค่ายสัตวแพทย์</p>
+  <h3 class="text-lg font-bold text-white mt-1">การผ่าปอดหมู&nbsp;</h3>
+</div></a></div>
+<div class="text-center mt-8"><a href="../files/projects.html" class="btn2">ดูผลงานทั้งหมด</a></div></section>
+<section class="max-w-6xl mx-auto px-4 mt-16 grid grid-cols-3 gap-4 text-center">
+<div class="panel p-6"><p class="text-3xl font-extrabold text-aqua">3.85</p><p class="text-sm mt-1">GPAX</p></div>
+<div class="panel p-6"><p class="text-3xl font-extrabold text-sakura">6</p><p class="text-sm mt-1">ผลงานและโครงงาน</p></div>
+<div class="panel p-6"><p class="text-3xl font-extrabold text-volt">12</p><p class="text-sm mt-1">เกียรติบัตร</p></div></section>
+</main>
+<footer class="border-t border-aqua/20 bg-panel/60 mt-16">
+<div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-3 text-sm text-slate-400">
+<p>&copy; 2026 ธนภัทร สายลม · Student Portfolio · TCAS รอบ Portfolio</p>
+<p><a href="../files/projects.html" class="hover:text-aqua">ผลงาน</a> &nbsp;|&nbsp; <a href="../files/activities.html" class="hover:text-aqua">กิจกรรม</a> &nbsp;|&nbsp; <a href="../files/contact.html" class="hover:text-aqua">ติดต่อ</a></p>
+</div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>

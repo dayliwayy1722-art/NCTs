@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Portfolio ธนภัทร สายลม</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Prompt','sans-serif']},colors:{ink:'#0a0b1e',panel:'#14163a',volt:'#7c3aed',sakura:'#ff4d8d',aqua:'#22d3ee'}}}}
+</script>
+<style>
+body{background:#0a0b1e;color:#dbe2ff;font-family:Prompt,sans-serif}
+.dots{background-image:radial-gradient(rgba(34,211,238,.13) 1px,transparent 1px);background-size:22px 22px}
+.speed{background:repeating-conic-gradient(from 0deg at 70% 45%,rgba(124,58,237,.16) 0 2deg,transparent 2deg 9deg)}
+.cut{clip-path:polygon(0 0,100% 0,100% 88%,94% 100%,0 100%)}
+.cut-r{clip-path:polygon(7% 0,100% 0,100% 100%,0 100%,0 12%)}
+.panel{background:#14163a;border:1px solid rgba(34,211,238,.25);transition:.25s}
+.panel:hover{border-color:#ff4d8d;box-shadow:0 0 28px rgba(255,77,141,.28)}
+.btn{display:inline-block;padding:.75rem 1.6rem;font-weight:700;color:#fff;background:linear-gradient(90deg,#ff4d8d,#7c3aed);clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%);transition:.2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn2{display:inline-block;padding:.7rem 1.5rem;font-weight:700;color:#22d3ee;border:2px solid #22d3ee;transition:.2s}
+.btn2:hover{background:#22d3ee;color:#0a0b1e}
+.h2{font-size:1.9rem;font-weight:800;color:#fff;border-left:6px solid #ff4d8d;padding-left:.8rem;margin-bottom:1.5rem}
+.nav a.on{color:#0a0b1e;background:#22d3ee}
+.nav a:not(.on):hover{color:#ff4d8d}
+.fade{animation:in .8s ease both}@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-aqua/20">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="text-xl font-extrabold text-white">TANAPAT<span class="text-sakura">.</span>PF</a>
+<button id="menuBtn" class="md:hidden text-aqua text-2xl" aria-label="เปิดเมนู">&#9776;</button>
+<nav id="menu" class="nav hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent flex-col md:flex-row gap-1 p-4 md:p-0 text-sm font-medium">
+<a href="index.html" class="px-4 py-2 ">หน้าแรก</a>
+<a href="about.html" class="px-4 py-2 ">เกี่ยวกับฉัน</a>
+<a href="projects.html" class="px-4 py-2 on" aria-current="page">ผลงาน</a>
+<a href="activities.html" class="px-4 py-2 ">กิจกรรม</a>
+<a href="contact.html" class="px-4 py-2 ">ติดต่อ</a>
+</nav>
+</div>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12"><h1 class="h2">ผลงานและโครงงาน</h1>
+<div id="filters" class="flex flex-wrap gap-3 mb-8">
+<button data-f="all" class="f btn2 !bg-aqua !text-ink">ทั้งหมด</button><button data-f="tech" class="f btn2">วิชาการ</button><button data-f="creative" class="f btn2">กิจกรรม/สร้างสรรค์</button></div>
+<div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><article class="proj panel overflow-hidden flex flex-col" data-cat="tech" data-title="แอปจัดการเวลาเรียน StudyQuest" data-type="โครงงานคอมพิวเตอร์" data-desc="แอปเว็บที่เปลี่ยนการทำการบ้านเป็นภารกิจแบบเกม มีระบบเลเวลและแต้มประสบการณ์ ทดลองใช้กับเพื่อน 40 คน พบว่าส่งงานตรงเวลาเพิ่มขึ้น 32% พัฒนาด้วย HTML, JavaScript และ Firebase" data-tags="HTML · JavaScript · Firebase">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 1 (แอปพลิเคชัน): images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="แอปจัดการเวลาเรียน StudyQuest" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">โครงงานคอมพิวเตอร์</p><h3 class="font-bold text-white text-lg mt-1">แอปจัดการเวลาเรียน StudyQuest</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+<article class="proj panel overflow-hidden flex flex-col" data-cat="tech" data-title="เครื่องกรองน้ำจากกากกาแฟ" data-type="โครงงานวิทยาศาสตร์" data-desc="ทดลองนำกากกาแฟมาเป็นตัวกรองโลหะหนักในน้ำ เปรียบเทียบกับถ่านกัมมันต์ 3 ชนิด ได้รับรางวัลเหรียญทองการประกวดโครงงานวิทยาศาสตร์ระดับเขตพื้นที่ฯ" data-tags="วิจัย · ทดลอง · วิเคราะห์ผล">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 2 (วิทยาศาสตร์): images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=700&q=80" alt="เครื่องกรองน้ำจากกากกาแฟ" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">โครงงานวิทยาศาสตร์</p><h3 class="font-bold text-white text-lg mt-1">เครื่องกรองน้ำจากกากกาแฟ</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+<article class="proj panel overflow-hidden flex flex-col" data-cat="creative" data-title="โปสเตอร์รณรงค์ลดขยะพลาสติก" data-type="งานออกแบบ" data-desc="ชุดโปสเตอร์สไตล์มังงะ 6 แผ่น เล่าเรื่องฮีโร่รักษ์โลก ติดบอร์ดโรงเรียนและเผยแพร่ใน Instagram ยอดเข้าถึงกว่า 12,000 ครั้ง" data-tags="Illustrator · Procreate">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 3 (ศิลปะ/ออกแบบ): images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="โปสเตอร์รณรงค์ลดขยะพลาสติก" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">งานออกแบบ</p><h3 class="font-bold text-white text-lg mt-1">โปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+<article class="proj panel overflow-hidden flex flex-col" data-cat="tech" data-title="งานวิจัย: ฝุ่น PM2.5 กับผลการเรียน" data-type="งานวิจัยวิชาการ" data-desc="สำรวจนักเรียน 200 คน วิเคราะห์ความสัมพันธ์ระหว่างคุณภาพอากาศกับสมาธิในห้องเรียน นำเสนอในงานประชุมวิชาการนักเรียนระดับภาค" data-tags="สถิติ · แบบสอบถาม · Excel">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 4 (งานวิจัย): images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f1?auto=format&fit=crop&w=700&q=80" alt="งานวิจัย: ฝุ่น PM2.5 กับผลการเรียน" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">งานวิจัยวิชาการ</p><h3 class="font-bold text-white text-lg mt-1">งานวิจัย: ฝุ่น PM2.5 กับผลการเรียน</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+<article class="proj panel overflow-hidden flex flex-col" data-cat="creative" data-title="เว็บไซต์ชมรมดนตรีของโรงเรียน" data-type="งานเว็บไซต์" data-desc="ออกแบบและพัฒนาเว็บไซต์ชมรม มีปฏิทินกิจกรรมและแกลเลอรีผลงาน ปัจจุบันชมรมใช้งานจริงรับสมัครสมาชิกใหม่" data-tags="Tailwind CSS · Figma">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 5 (เว็บไซต์): images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=80" alt="เว็บไซต์ชมรมดนตรีของโรงเรียน" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">งานเว็บไซต์</p><h3 class="font-bold text-white text-lg mt-1">เว็บไซต์ชมรมดนตรีของโรงเรียน</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+<article class="proj panel overflow-hidden flex flex-col" data-cat="creative" data-title="โครงการห้องสมุดเคลื่อนที่" data-type="กิจกรรมสร้างสรรค์" data-desc="ระดมหนังสือ 800 เล่ม จัดกิจกรรมอ่านนิทานและสอนวิชาคอมพิวเตอร์พื้นฐานให้เด็กโรงเรียนขนาดเล็ก 3 แห่ง ร่วมกับเพื่อน 15 คน" data-tags="การทำงานเป็นทีม · จิตอาสา">
+<!-- เปลี่ยนเป็นภาพปกผลงานที่ 6 (โครงการจิตอาสา): images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="โครงการห้องสมุดเคลื่อนที่" class="w-full aspect-video object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/700x600/14163a/22d3ee?text=Image'">
+<div class="p-5 flex flex-col flex-1"><p class="text-aqua text-sm">กิจกรรมสร้างสรรค์</p><h3 class="font-bold text-white text-lg mt-1">โครงการห้องสมุดเคลื่อนที่</h3>
+<button class="open btn mt-auto self-start mt-5">ดูรายละเอียด</button></div></article>
+</div></section>
+</main>
+<footer class="border-t border-aqua/20 bg-panel/60 mt-16">
+<div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-3 text-sm text-slate-400">
+<p>&copy; 2026 ธนภัทร สายลม · Student Portfolio · TCAS รอบ Portfolio</p>
+<p><a href="projects.html" class="hover:text-aqua">ผลงาน</a> &nbsp;|&nbsp; <a href="activities.html" class="hover:text-aqua">กิจกรรม</a> &nbsp;|&nbsp; <a href="contact.html" class="hover:text-aqua">ติดต่อ</a></p>
+</div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+
+const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.proj')];
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.f').forEach(x=>x.classList.remove('!bg-aqua','!text-ink'));b.classList.add('!bg-aqua','!text-ink');
+ cards.forEach(c=>c.classList.toggle('hidden',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f))});
+const m=$('#modal');
+cards.forEach(c=>c.querySelector('.open').onclick=()=>{const i=c.querySelector('img');
+ $('#mImg').src=i.src.replace(/w=\d+/,'w=1400');$('#mImg').alt=c.dataset.title;
+ $('#mType').textContent=c.dataset.type;$('#mTitle').textContent=c.dataset.title;
+ $('#mDesc').textContent=c.dataset.desc;$('#mTags').textContent=c.dataset.tags;m.classList.remove('hidden')});
+$('#mClose').onclick=()=>m.classList.add('hidden');
+m.onclick=e=>{if(e.target===m)m.classList.add('hidden')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.add('hidden')});
+</script>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+<div class="panel max-w-3xl w-full max-h-[92vh] overflow-y-auto relative" role="dialog" aria-modal="true">
+<button id="mClose" class="absolute top-2 right-4 text-3xl text-white z-10" aria-label="ปิด">&times;</button>
+<!-- รูปใน Modal: ดึงจากการ์ดที่คลิกอัตโนมัติ (เปลี่ยนที่การ์ดด้านบนก็พอ) -->
+<img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+<div class="p-6"><p id="mType" class="text-aqua text-sm"></p><h2 id="mTitle" class="text-2xl font-extrabold text-white mt-1"></h2>
+<p id="mDesc" class="mt-4 leading-loose text-slate-300"></p><p id="mTags" class="mt-4 text-sakura text-sm font-medium"></p></div></div></div>
+</body>
+</html>

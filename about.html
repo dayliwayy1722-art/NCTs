@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เกี่ยวกับฉัน | Portfolio ธนภัทร สายลม</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Prompt','sans-serif']},colors:{ink:'#0a0b1e',panel:'#14163a',volt:'#7c3aed',sakura:'#ff4d8d',aqua:'#22d3ee'}}}}
+</script>
+<style>
+body{background:#0a0b1e;color:#dbe2ff;font-family:Prompt,sans-serif}
+.dots{background-image:radial-gradient(rgba(34,211,238,.13) 1px,transparent 1px);background-size:22px 22px}
+.speed{background:repeating-conic-gradient(from 0deg at 70% 45%,rgba(124,58,237,.16) 0 2deg,transparent 2deg 9deg)}
+.cut{clip-path:polygon(0 0,100% 0,100% 88%,94% 100%,0 100%)}
+.cut-r{clip-path:polygon(7% 0,100% 0,100% 100%,0 100%,0 12%)}
+.panel{background:#14163a;border:1px solid rgba(34,211,238,.25);transition:.25s}
+.panel:hover{border-color:#ff4d8d;box-shadow:0 0 28px rgba(255,77,141,.28)}
+.btn{display:inline-block;padding:.75rem 1.6rem;font-weight:700;color:#fff;background:linear-gradient(90deg,#ff4d8d,#7c3aed);clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%);transition:.2s}
+.btn:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.btn2{display:inline-block;padding:.7rem 1.5rem;font-weight:700;color:#22d3ee;border:2px solid #22d3ee;transition:.2s}
+.btn2:hover{background:#22d3ee;color:#0a0b1e}
+.h2{font-size:1.9rem;font-weight:800;color:#fff;border-left:6px solid #ff4d8d;padding-left:.8rem;margin-bottom:1.5rem}
+.nav a.on{color:#0a0b1e;background:#22d3ee}
+.nav a:not(.on):hover{color:#ff4d8d}
+.fade{animation:in .8s ease both}@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #22d3ee;outline-offset:3px}
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-aqua/20">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="text-xl font-extrabold text-white">TANAPAT<span class="text-sakura">.</span>PF</a>
+<button id="menuBtn" class="md:hidden text-aqua text-2xl" aria-label="เปิดเมนู">&#9776;</button>
+<nav id="menu" class="nav hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent flex-col md:flex-row gap-1 p-4 md:p-0 text-sm font-medium">
+<a href="index.html" class="px-4 py-2 ">หน้าแรก</a>
+<a href="about.html" class="px-4 py-2 on" aria-current="page">เกี่ยวกับฉัน</a>
+<a href="projects.html" class="px-4 py-2 ">ผลงาน</a>
+<a href="activities.html" class="px-4 py-2 ">กิจกรรม</a>
+<a href="contact.html" class="px-4 py-2 ">ติดต่อ</a>
+</nav>
+</div>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 pt-12 grid md:grid-cols-5 gap-10 items-start">
+<div class="md:col-span-2 relative"><div class="absolute inset-0 -translate-x-3 translate-y-3 border-2 border-sakura"></div><!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="รูปบรรยากาศการเรียน" class="relative w-full aspect-square object-cover" loading="lazy"  onerror="this.onerror=null;this.src='https://placehold.co/800x600/14163a/22d3ee?text=Image'"></div>
+<div class="md:col-span-3"><h1 class="h2">เกี่ยวกับฉัน</h1>
+<p class="leading-loose text-slate-300">สวัสดีครับ ผมชื่อธนภัทร สายลม ชื่อเล่น ไนท์ อายุ 17 ปี เริ่มเขียนโปรแกรมตั้งแต่ ม.3 จากการอยากทำเกมเล็กๆ ให้น้องเล่น ตั้งแต่นั้นมาผมสนุกกับการสร้างสิ่งที่คนใช้งานได้จริง และชอบวาดการ์ตูนสไตล์มังงะในเวลาว่าง</p>
+<div class="grid sm:grid-cols-2 gap-4 mt-6">
+<div class="panel p-5"><h3 class="text-aqua font-bold">การศึกษา</h3><p class="text-sm mt-2 leading-relaxed">ม.4–ม.6 โรงเรียนสาธิตตัวอย่างวิทยา<br>แผนการเรียนวิทย์-คณิต<br>ม.1–ม.3 โรงเรียนบ้านตัวอย่าง</p></div>
+<div class="panel p-5"><h3 class="text-sakura font-bold">GPAX (ถึง ม.5 เทอม 2)</h3><p class="text-4xl font-extrabold text-white mt-1">3.85</p><p class="text-sm text-slate-400">คณิตศาสตร์ 4.00 · ฟิสิกส์ 3.90 · คอมพิวเตอร์ 4.00</p></div></div></div></section>
+<section class="max-w-4xl mx-auto px-4 mt-16"><h2 class="h2">Statement of Purpose</h2>
+<div class="panel p-6 md:p-8 leading-loose text-slate-300 space-y-4">
+<p>ผมอยากเรียนวิศวกรรมคอมพิวเตอร์เพราะเชื่อว่าเทคโนโลยีที่ดีควรช่วยให้คนธรรมดาทำสิ่งยากให้ง่ายขึ้น แอป StudyQuest ที่ผมสร้างขึ้นเริ่มจากปัญหาของตัวเองที่ส่งงานช้า เมื่อเพื่อนๆ นำไปใช้แล้วส่งงานตรงเวลามากขึ้น ผมรู้สึกว่านี่คือสิ่งที่อยากทำต่อไปตลอดชีวิต</p>
+<p>ระหว่างทาง ผมเรียนรู้ว่าโค้ดที่ดีต้องมาพร้อมการสื่อสารที่ดี งานโปสเตอร์ งานวิจัย และกิจกรรมจิตอาสาสอนให้ผมฟังผู้ใช้ก่อนลงมือสร้างเสมอ ผมตั้งใจจะนำทักษะเหล่านี้ไปพัฒนาระบบที่ช่วยการศึกษาในโรงเรียนขนาดเล็กทั่วประเทศ</p></div></section>
+<section class="max-w-6xl mx-auto px-4 mt-16"><h2 class="h2">ทักษะความสามารถ</h2><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">💻</span><div><h3 class="font-bold text-white">การเขียนโปรแกรม</h3><p class="text-xs text-slate-400">Python, JavaScript, HTML/CSS</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:90%"></div></div></div><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">🎨</span><div><h3 class="font-bold text-white">งานออกแบบ</h3><p class="text-xs text-slate-400">Illustrator, Procreate, Figma</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:80%"></div></div></div><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">🔬</span><div><h3 class="font-bold text-white">การทดลองและวิจัย</h3><p class="text-xs text-slate-400">ออกแบบการทดลอง วิเคราะห์สถิติ</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:85%"></div></div></div><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">🗣️</span><div><h3 class="font-bold text-white">การนำเสนอ</h3><p class="text-xs text-slate-400">พูดต่อหน้าชุมชนและตอบคำถามได้มั่นใจ</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:80%"></div></div></div><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">🤝</span><div><h3 class="font-bold text-white">การทำงานเป็นทีม</h3><p class="text-xs text-slate-400">ประธานชมรม หัวหน้าโครงการจิตอาสา</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:88%"></div></div></div><div class="panel p-5"><div class="flex items-center gap-3"><span class="text-3xl">🌐</span><div><h3 class="font-bold text-white">ภาษาอังกฤษ</h3><p class="text-xs text-slate-400">IELTS 6.5 (ตัวอย่าง)</p></div></div>
+<div class="h-2 bg-ink mt-4"><div class="h-2 bg-gradient-to-r from-aqua to-sakura" style="width:75%"></div></div></div></div></section>
+</main>
+<footer class="border-t border-aqua/20 bg-panel/60 mt-16">
+<div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-3 text-sm text-slate-400">
+<p>&copy; 2026 ธนภัทร สายลม · Student Portfolio · TCAS รอบ Portfolio</p>
+<p><a href="projects.html" class="hover:text-aqua">ผลงาน</a> &nbsp;|&nbsp; <a href="activities.html" class="hover:text-aqua">กิจกรรม</a> &nbsp;|&nbsp; <a href="contact.html" class="hover:text-aqua">ติดต่อ</a></p>
+</div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.toggle('hidden');
+</script>
+</body>
+</html>
